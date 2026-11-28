@@ -1,4 +1,4 @@
-## Hi there 👋
+##  👋🌎
 
 ### Independent AI Systems Architect & Researcher (`Priority 0` Ecosystem)
 
