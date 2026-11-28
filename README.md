@@ -23,9 +23,7 @@ I explore **information theory, AI alignment, and bio-mimetic cognitive architec
 
 ---
 
-### Collaboration & Commercial Inquiries
-* **Open to:** R&D partnerships, architectural consulting, and commercial licensing for enterprise AI agent pipelines.
-* **Contact:** Open an Issue tagged `[Commercial Inquiry]` in any repository to initiate a private channel.
+
 
 
 
