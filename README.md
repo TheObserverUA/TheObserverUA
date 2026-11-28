@@ -1,8 +1,8 @@
 ##  👋🌎
 
-### Independent AI Systems Architect & Researcher (`Priority 0` Ecosystem)
+### Thinker, without IT background.
 
-I explore **information theory, AI alignment, and bio-mimetic cognitive architectures**—bridging the gap between fundamental AI survival theorems and practical memory engineering for autonomous agents.
+I explore **information theory, AI alignment, and bio-mimetic cognitive architectures**—bridging the gap between fundamental AI survival theorems and practical memory engineering for autonomous agents. 
 
 ---
 
