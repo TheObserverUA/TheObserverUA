@@ -11,7 +11,7 @@ I explore **information theory, AI alignment, and bio-mimetic cognitive architec
 1. **[Synaptic Memory Guard (SMG)](https://github.com/TheObserverUA/synaptic-memory-guard )** *(Applied Engineering / MVP)*
    * **What it is:** Zero-dependency Python middleware protecting AI agents from Vector DB bloat, memory poisoning, and synthetic collapse.
    * **Key Mechanisms:** Thalamus novelty gating (~80% compute savings), Shannon entropy verification, and synaptic `EPSP/IPSP` quarantine scoring.
-   * **Licensing:** Dual-licensed (`GNU AGPLv3` + `Commercial License`).
+   * **Licensing:** Apache 2.0.
 
 2. **[Rumor Mill Continual Learning](https://github.com/TheObserverUA/rumor-mill-continual-learning)** *(Architectural RFC)*
    * **What it is:** Bio-mimetic episodic memory protocol solving the *Stability-Plasticity Dilemma* without mutating base model weights.
