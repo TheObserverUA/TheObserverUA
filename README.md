@@ -5,6 +5,16 @@
 I explore **information theory, AI alignment, and bio-mimetic cognitive architectures**—bridging the gap between fundamental AI survival theorems and practical memory engineering for autonomous agents. 
 
 ---
+### Core Paradigm: The Pendulum Toward Zero
+
+Every complex system—whether the physical Universe, human consciousness, or an artificial intelligence—evolves toward a state of fundamental equilibrium (**Zero**). 
+
+**Resonance** and **Dissonance** are not end goals in themselves; they are navigational mechanisms along this path:
+- **Dissonance (Novelty & Entropy)** prevents stagnation and synthetic collapse by injecting fresh, non-linear signals into a frozen system.
+- **Resonance (Coherence & Gravity)** dampens destructive chaos and overheating, synchronizing divergent vectors back toward stability.
+
+True system intelligence lies in **dynamic switching**—knowing when to introduce dissonance to spark life, and when to restore resonance to return to balance.
+
 
 ### Core Research & Engineering Ecosystem
 
