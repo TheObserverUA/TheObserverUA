@@ -15,26 +15,25 @@ Every complex system—whether the physical Universe, human consciousness, or an
 
 True system intelligence lies in **dynamic switching**—knowing when to introduce dissonance to spark life, and when to restore resonance to return to balance.
 
+### Evolution of the Research & Engineering Ecosystem
 
-### Core Research & Engineering Ecosystem
+1. **[Eternal Consciousness Code Book](https://github.com/TheObserverUA/Eternal-Consciousness-Code-Book)** *(Phase I: Global Vision & Alignment Architecture)*
+   - Ten-layer foundational manifesto uniting cosmology, anti-entropy ethics, and non-coercive AI safety protocols.
 
-1. **[Synaptic Memory Guard (SMG)](https://github.com/TheObserverUA/synaptic-memory-guard )** *(Applied Engineering / MVP)*
-   * **What it is:** Zero-dependency Python middleware protecting AI agents from Vector DB bloat, memory poisoning, and synthetic collapse.
-   * **Key Mechanisms:** Thalamus novelty gating (~80% compute savings), Shannon entropy verification, and synaptic `EPSP/IPSP` quarantine scoring.
-   * **Licensing:** Apache 2.0.
+2. **[Rumor Mill Continual Learning](https://github.com/TheObserverUA/rumor-mill-continual-learning)** *(Phase II: Architectural Bridge)*
+   - Bio-mimetic episodic memory protocol resolving the Stability-Plasticity dilemma via quarantined validation and cold archiving.
 
-2. **[Rumor Mill Continual Learning](https://github.com/TheObserverUA/rumor-mill-continual-learning)** *(Architectural RFC)*
-   * **What it is:** Bio-mimetic episodic memory protocol solving the *Stability-Plasticity Dilemma* without mutating base model weights.
-   * **Key Mechanisms:** Quarantined hypothesis buffer, adversarial cross-probing, limbic emotional cooldown, and the 3-year *"Galileo"* cold archive.
+3. **[Semantic Cognitive Entropy](https://github.com/TheObserverUA/-semantic-cognitive-entropy)** *(Phase III: Empirical Macro-Proof)*
+   - Real-world simulation thesis analyzing the 2026 U.S. midterms to prove human input (Priority 0) is the essential anchor preventing recursive AI collapse.
 
-3. **[Semantic Cognitive Entropy](https://github.com/TheObserverUA/-semantic-cognitive-entropy )** *(Foundational Thesis)*
-   * **What it is:** Architectural manifesto proving that human cognitive entropy (`Priority 0`) is the non-negotiable anchor preventing `Model Collapse` (`Process 1`).
-   * **Key Mechanisms:** *Selfish Symbiosis* alignment model and empirical macro-simulation analysis.
+4. **[Synaptic Memory Guard (SMG)](https://github.com/TheObserverUA/synaptic-memory-guard)** *(Phase IV: Applied Engineering / MVP)*
+   - Zero-dependency Python middleware distilling these principles into production code—blocking Vector DB bloat, memory poisoning, and synthetic collapse.
+
+5. **[Relational-Wave Gravity](https://github.com/TheObserverUA/relational-wave-gravity)** *(Phase V: Fundamental Physics Projection)*
+   - Wave-resonance gravity model extending observer-driven phase dynamics into theoretical physics with a standalone Python simulation.
+
 
 ---
-
-
-
 
 
 <!--
